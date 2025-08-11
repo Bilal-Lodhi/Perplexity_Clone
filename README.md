@@ -31,7 +31,6 @@ TAVILY\_API\_KEY=your\_tavily\_key\_here
 GEMINI\_API\_KEY=your\_gemini\_key\_here
 MODEL\_PATH=C:\\path\\to\\sentence-transformer\\model
 
-✅ Make sure .env is listed in .gitignore before committing.
 
 3️⃣ Install dependencies
 Backend (FastAPI)
